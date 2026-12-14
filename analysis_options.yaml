@@ -1,0 +1,8 @@
+analyzer:
+  errors:
+    dead_code: warning
+    unused_import: warning
+  exclude:
+    - build/**
+    - android/**
+    - web/**
